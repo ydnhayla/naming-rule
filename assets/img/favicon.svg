@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="파일명 규칙소">
+  <rect width="64" height="64" rx="14" fill="#14655a"/>
+  <path d="M10 22.5c0-2.5 2-4.5 4.5-4.5h9.2l4.2 5.2h21.6c2.5 0 4.5 2 4.5 4.5v21.8c0 2.5-2 4.5-4.5 4.5h-35c-2.5 0-4.5-2-4.5-4.5V22.5Z" fill="#1d8172"/>
+  <path d="m21 37.5 6.4 6.4 15-16.4" fill="none" stroke="#fffdf8" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

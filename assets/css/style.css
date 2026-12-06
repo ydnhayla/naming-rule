@@ -285,7 +285,7 @@ p { margin: 0 0 1em; }
 .part-ver { background: color-mix(in srgb, #2f5387 12%, transparent); color: color-mix(in srgb, #2f5387 82%, var(--ink)); }
 .part-status { background: color-mix(in srgb, #9c4a2e 12%, transparent); color: color-mix(in srgb, #9c4a2e 82%, var(--ink)); }
 .part-author { background: color-mix(in srgb, #55602f 14%, transparent); color: color-mix(in srgb, #55602f 82%, var(--ink)); }
-.part-ext { color: var(--muted); }
+.part-ext { color: var(--muted); white-space: nowrap; }
 @media (prefers-color-scheme: dark) {
   .part-doc, .part-ver, .part-status, .part-author { color: var(--ink); }
 }

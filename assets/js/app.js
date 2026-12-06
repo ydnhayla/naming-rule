@@ -246,8 +246,8 @@
 
     var hint = el("project-hint");
     if (st.projectRaw !== st.project && st.projectRaw.trim() !== "") {
-      hint.textContent = "정리된 이름: " + st.project;
-      hint.className = "hint warn";
+      hint.textContent = "공백과 쓸 수 없는 문자를 정리했습니다 → " + (st.project || "이름 없음");
+      hint.className = "hint";
     } else {
       hint.textContent = "공백은 구분자로 바꾸고, 쓸 수 없는 문자는 자동으로 지웁니다.";
       hint.className = "hint";

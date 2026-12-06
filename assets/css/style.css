@@ -278,7 +278,8 @@ p { margin: 0 0 1em; }
   font-family: var(--mono); font-size: .98rem; line-height: 1.8; word-break: break-all;
   color: var(--ink);
 }
-.part { border-radius: 5px; padding: .05em .11em; }
+.part { border-radius: 5px; padding: .05em .11em; white-space: nowrap; }
+.part-project { white-space: normal; }
 .part-date { background: var(--brand-soft); color: var(--brand); }
 .part-project { background: var(--amber-soft); color: var(--amber); }
 .part-doc { background: color-mix(in srgb, #7b4b8f 12%, transparent); color: color-mix(in srgb, #6b3f7a 85%, var(--ink)); }
